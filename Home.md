@@ -6,7 +6,7 @@ Assuming you have pip, Python 2.7 and PyQt4 on your system, installation is as s
 
 `pip install openQCD-input-file-editor`
 
-Or have a look at:
+More detailed instructions:
 
 * [How to install it](installation)
 * [How to use it](using-the-program)
